@@ -1,0 +1,12 @@
+[project]
+name = "shelterkin-mesh-sim"
+version = "0.1.0"
+description = "Software simulation of a Shelterkin-style text mesh. Not radio hardware."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ash J. Ryker" }]
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
